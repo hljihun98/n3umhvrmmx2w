@@ -1,0 +1,7 @@
+{
+  "name": "notes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "OUT=index.html node build.js" },
+  "dependencies": { "chart.js": "^4.6.2", "leaflet": "^1.9.4", "lucide-static": "^1.84.0", "pretendard": "1.3.9" }
+}

@@ -1,0 +1,25 @@
+<div id="lock"><form id="lk-form" autocomplete="off">
+  <div class="lk-heart"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.1C1 8.3 3.2 4.5 7 4.5c2.1 0 3.6 1.1 5 2.9 1.4-1.8 2.9-2.9 5-2.9 3.8 0 6 3.8 4.5 7.4C19.5 16.4 12 21 12 21z"/></svg></div>
+  <div class="lk-title">MY JAPAN TRIP</div>
+  <div class="lk-sub">비밀번호를 입력해 주세요</div>
+  <input id="lk-pw" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="12" aria-label="비밀번호" placeholder="••••">
+  <div id="lk-msg" class="lk-msg"></div>
+  <label class="lk-rem"><input type="checkbox" id="lk-rem" checked> 이 기기에서 기억하기</label>
+  <button type="submit" class="lk-btn">열기</button>
+</form></div>
+<style>
+#lock{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:24px;background:radial-gradient(120% 80% at 50% 0%,#FBEEF0 0%,#F7F6F2 60%);font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;color:#242923}
+#lk-form{width:min(320px,100%);background:#fff;border:1px solid #E7E3DA;border-radius:22px;padding:30px 24px 22px;text-align:center;box-shadow:0 18px 40px rgba(52,72,60,.12)}
+.lk-heart svg{width:40px;height:40px;fill:#E3939E;animation:lkb 1.8s ease-in-out infinite}
+@keyframes lkb{0%,100%{transform:scale(1)}15%{transform:scale(1.15)}30%{transform:scale(1)}}
+.lk-title{margin-top:8px;font-size:15px;font-weight:600;letter-spacing:.14em;color:#34483C}
+.lk-sub{margin-top:6px;font-size:13.5px;color:#8C918A}
+#lk-pw{margin-top:18px;width:100%;font-size:24px;letter-spacing:.5em;text-align:center;padding:12px 0 12px .5em;border:1px solid #DDD8CC;border-radius:14px;background:#FAF9F6;outline:none;color:#242923}
+#lk-pw:focus{border-color:#34483C;box-shadow:0 0 0 3px rgba(52,72,60,.12)}
+.lk-msg{min-height:18px;margin-top:8px;font-size:12.5px;color:#C0646F}
+.lk-rem{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;color:#8C918A;margin:6px 0 14px}
+.lk-btn{width:100%;min-height:46px;border:0;border-radius:14px;background:#34483C;color:#fff;font-size:15px;font-weight:600}
+#lock.busy .lk-btn{opacity:.6}#lock.busy .lk-btn::after{content:" …"}
+#lock.err #lk-form{animation:lks .4s}
+@keyframes lks{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+</style>
