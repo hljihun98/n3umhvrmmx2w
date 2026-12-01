@@ -503,3 +503,9 @@ details.fold .fold-body>.card:first-child{margin-top:0}
 .ev-card .ph.poster .pst-name,.next .ph.poster .pst-name{font-size:11px}
 .ev-card .ph.poster .pst-kind,.ev-card .ph.poster .pst-local,.ev-card .ph.poster .pst-g,.next .ph.poster .pst-local,.next .ph.poster .pst-g,.list-row .ph.poster .pst-in,.list-row .ph.poster .pst-g{display:none}
 .ev-card .ph.poster .pst-in,.next .ph.poster .pst-in{padding:6px}
+
+/* restaurant guide */
+.rguide{margin-top:10px;display:grid;gap:7px;padding:10px 12px;border-radius:12px;background:#FBF4F0;font-size:12.5px;line-height:1.5}
+.rguide div{display:grid;grid-template-columns:48px 1fr;gap:6px}
+.rguide b{font-weight:600;color:#B5606C;font-size:11.5px;padding-top:1px}
+.rguide span{color:#3a3f39}
